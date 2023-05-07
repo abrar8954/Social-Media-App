@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "1003566437672",
+    "firebase_url": "https://rn--instagram-clone-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "rn--instagram-clone",
+    "storage_bucket": "rn--instagram-clone.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1003566437672:android:94c455ab02001096482c1d",
+        "android_client_info": {
+          "package_name": "com.instagram.simcoder"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1003566437672-irlnt7if2b1s52s1oanvi23m356j2etn.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDYOGA4JTKsbCZxE_OWOKgNanOCYGR0UXY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1003566437672-irlnt7if2b1s52s1oanvi23m356j2etn.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

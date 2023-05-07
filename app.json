@@ -1,0 +1,36 @@
+{
+  "expo": {
+    "name": "Tiny",
+    "slug": "Tiny",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "android": {
+      "googleServicesFile": "./google-services.json",
+      "package": "com.tiny.abrarsardar",
+      "config": {
+      }
+    },
+    "ios": {
+      "buildNumber": "1.0.0",
+      "supportsTablet": true,
+      "bundleIdentifier": "com.tiny.abrarsardar",
+      "config": {
+      }
+      
+    },
+    "web": {
+      "favicon": "./assets/logo.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "b45f548f-be58-48a6-b90a-39c7d8682fb3"
+      }
+    }
+  }
+}
